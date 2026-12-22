@@ -1,0 +1,23 @@
+{
+  "name": "maccimo-dictation",
+  "version": "0.1.0",
+  "description": "Find what you dictated, see your stats, and edit your Dictionary and Snippets in Maccimo Dictation.",
+  "author": {
+    "name": "Go Brand LLC",
+    "url": "https://maccimo.com"
+  },
+  "homepage": "https://maccimo.com/dictation",
+  "repository": "https://github.com/go-brand/maccimo-plugins",
+  "license": "MIT",
+  "keywords": [
+    "maccimo",
+    "dictation",
+    "mac"
+  ],
+  "displayName": "Maccimo Dictation",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://maccimo.com/dictation",
+  "privacyPolicyUrl": "https://maccimo.com/privacy",
+  "termsOfServiceUrl": "https://maccimo.com/terms",
+  "supportUrl": "https://maccimo.com/help"
+}

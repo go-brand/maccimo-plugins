@@ -1,0 +1,23 @@
+{
+  "name": "maccimo-record",
+  "version": "0.1.0",
+  "description": "Record your Mac's screen, one app window or part of it, and take screenshots with Maccimo Record.",
+  "author": {
+    "name": "Go Brand LLC",
+    "url": "https://maccimo.com"
+  },
+  "homepage": "https://maccimo.com/record",
+  "repository": "https://github.com/go-brand/maccimo-plugins",
+  "license": "MIT",
+  "keywords": [
+    "maccimo",
+    "record",
+    "mac"
+  ],
+  "displayName": "Maccimo Record",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://maccimo.com/record",
+  "privacyPolicyUrl": "https://maccimo.com/privacy",
+  "termsOfServiceUrl": "https://maccimo.com/terms",
+  "supportUrl": "https://maccimo.com/help"
+}

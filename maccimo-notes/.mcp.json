@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "maccimo-notes": {
+      "command": "/Applications/Maccimo Notes.app/Contents/MacOS/MaccimoNotes",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

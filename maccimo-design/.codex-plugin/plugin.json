@@ -1,0 +1,41 @@
+{
+  "name": "maccimo-design",
+  "version": "0.1.0",
+  "description": "Design app and web screens on the Maccimo Design canvas.",
+  "author": {
+    "name": "Go Brand LLC",
+    "url": "https://maccimo.com"
+  },
+  "homepage": "https://maccimo.com/design",
+  "repository": "https://github.com/go-brand/maccimo-plugins",
+  "license": "MIT",
+  "keywords": [
+    "maccimo",
+    "design",
+    "mac"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Maccimo Design",
+    "shortDescription": "Design screens on your Mac",
+    "longDescription": "Design app and web screens on the Maccimo Design canvas.",
+    "developerName": "Maccimo",
+    "category": "Productivity",
+    "capabilities": [
+      "Design screens",
+      "Edit components",
+      "Build prototypes"
+    ],
+    "websiteURL": "https://maccimo.com/design",
+    "privacyPolicyURL": "https://maccimo.com/privacy",
+    "termsOfServiceURL": "https://maccimo.com/terms",
+    "defaultPrompt": [
+      "Design a sign-up screen for my app",
+      "Turn this page into three variations",
+      "Make a prototype of this flow"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "supportURL": "https://maccimo.com/help"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "maccimo-record",
+  "version": "0.1.0",
+  "description": "Record your Mac's screen, one app window or part of it, and take screenshots with Maccimo Record.",
+  "author": {
+    "name": "Go Brand LLC",
+    "url": "https://maccimo.com"
+  },
+  "homepage": "https://maccimo.com/record",
+  "repository": "https://github.com/go-brand/maccimo-plugins",
+  "license": "MIT",
+  "keywords": [
+    "maccimo",
+    "record",
+    "mac"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Maccimo Record",
+    "shortDescription": "Record your screen from a chat",
+    "longDescription": "Record your Mac's screen, one app window or part of it, and take screenshots with Maccimo Record.",
+    "developerName": "Maccimo",
+    "category": "Productivity",
+    "capabilities": [
+      "Record the screen",
+      "Record one window",
+      "Take screenshots"
+    ],
+    "websiteURL": "https://maccimo.com/record",
+    "privacyPolicyURL": "https://maccimo.com/privacy",
+    "termsOfServiceURL": "https://maccimo.com/terms",
+    "defaultPrompt": [
+      "Record this app while you test it",
+      "Take a screenshot of the Safari window",
+      "Record a short demo of this bug"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "supportURL": "https://maccimo.com/help"
+  }
+}

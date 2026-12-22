@@ -1,0 +1,42 @@
+{
+  "name": "maccimo-notes",
+  "version": "0.1.0",
+  "description": "Read, write and organize your notes, tasks and bookmarks in Maccimo Notes.",
+  "author": {
+    "name": "Go Brand LLC",
+    "url": "https://maccimo.com"
+  },
+  "homepage": "https://maccimo.com/notes",
+  "repository": "https://github.com/go-brand/maccimo-plugins",
+  "license": "MIT",
+  "keywords": [
+    "maccimo",
+    "notes",
+    "mac"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Maccimo Notes",
+    "shortDescription": "Read, write and organize your notes",
+    "longDescription": "Read, write and organize your notes, tasks and bookmarks in Maccimo Notes.",
+    "developerName": "Maccimo",
+    "category": "Productivity",
+    "capabilities": [
+      "Read notes",
+      "Write notes",
+      "Manage tasks",
+      "Find bookmarks"
+    ],
+    "websiteURL": "https://maccimo.com/notes",
+    "privacyPolicyURL": "https://maccimo.com/privacy",
+    "termsOfServiceURL": "https://maccimo.com/terms",
+    "defaultPrompt": [
+      "Summarize my notes about the launch",
+      "Add a task to call the bank tomorrow",
+      "Turn this chat into a note"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "supportURL": "https://maccimo.com/help"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "maccimo-clean": {
+      "command": "/Applications/Maccimo Clean.app/Contents/MacOS/MaccimoClean",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

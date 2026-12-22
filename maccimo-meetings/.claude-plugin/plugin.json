@@ -1,0 +1,23 @@
+{
+  "name": "maccimo-meetings",
+  "version": "0.1.0",
+  "description": "Ask what was said, decided or agreed in the meetings Maccimo Meetings recorded.",
+  "author": {
+    "name": "Go Brand LLC",
+    "url": "https://maccimo.com"
+  },
+  "homepage": "https://maccimo.com/meetings",
+  "repository": "https://github.com/go-brand/maccimo-plugins",
+  "license": "MIT",
+  "keywords": [
+    "maccimo",
+    "meetings",
+    "mac"
+  ],
+  "displayName": "Maccimo Meetings",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://maccimo.com/meetings",
+  "privacyPolicyUrl": "https://maccimo.com/privacy",
+  "termsOfServiceUrl": "https://maccimo.com/terms",
+  "supportUrl": "https://maccimo.com/help"
+}

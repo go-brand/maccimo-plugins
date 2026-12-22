@@ -1,0 +1,23 @@
+{
+  "name": "maccimo-design",
+  "version": "0.1.0",
+  "description": "Design app and web screens on the Maccimo Design canvas.",
+  "author": {
+    "name": "Go Brand LLC",
+    "url": "https://maccimo.com"
+  },
+  "homepage": "https://maccimo.com/design",
+  "repository": "https://github.com/go-brand/maccimo-plugins",
+  "license": "MIT",
+  "keywords": [
+    "maccimo",
+    "design",
+    "mac"
+  ],
+  "displayName": "Maccimo Design",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://maccimo.com/design",
+  "privacyPolicyUrl": "https://maccimo.com/privacy",
+  "termsOfServiceUrl": "https://maccimo.com/terms",
+  "supportUrl": "https://maccimo.com/help"
+}

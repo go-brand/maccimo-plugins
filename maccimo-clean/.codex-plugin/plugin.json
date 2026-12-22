@@ -1,0 +1,40 @@
+{
+  "name": "maccimo-clean",
+  "version": "0.1.0",
+  "description": "See what fills your Mac and free up space with Maccimo Clean.",
+  "author": {
+    "name": "Go Brand LLC",
+    "url": "https://maccimo.com"
+  },
+  "homepage": "https://maccimo.com/clean",
+  "repository": "https://github.com/go-brand/maccimo-plugins",
+  "license": "MIT",
+  "keywords": [
+    "maccimo",
+    "clean",
+    "mac"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Maccimo Clean",
+    "shortDescription": "Free up space on your Mac",
+    "longDescription": "See what fills your Mac and free up space with Maccimo Clean.",
+    "developerName": "Maccimo",
+    "category": "Productivity",
+    "capabilities": [
+      "See what uses space",
+      "Move junk to the Trash"
+    ],
+    "websiteURL": "https://maccimo.com/clean",
+    "privacyPolicyURL": "https://maccimo.com/privacy",
+    "termsOfServiceURL": "https://maccimo.com/terms",
+    "defaultPrompt": [
+      "What's taking up space on my Mac?",
+      "Free up space, but ask me first",
+      "Find big files I no longer need"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "supportURL": "https://maccimo.com/help"
+  }
+}

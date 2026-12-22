@@ -1,0 +1,42 @@
+{
+  "name": "maccimo-dictation",
+  "version": "0.1.0",
+  "description": "Find what you dictated, see your stats, and edit your Dictionary and Snippets in Maccimo Dictation.",
+  "author": {
+    "name": "Go Brand LLC",
+    "url": "https://maccimo.com"
+  },
+  "homepage": "https://maccimo.com/dictation",
+  "repository": "https://github.com/go-brand/maccimo-plugins",
+  "license": "MIT",
+  "keywords": [
+    "maccimo",
+    "dictation",
+    "mac"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Maccimo Dictation",
+    "shortDescription": "Find and tidy what you dictated",
+    "longDescription": "Find what you dictated, see your stats, and edit your Dictionary and Snippets in Maccimo Dictation.",
+    "developerName": "Maccimo",
+    "category": "Productivity",
+    "capabilities": [
+      "Search dictations",
+      "Edit the Dictionary",
+      "Edit Snippets",
+      "See stats"
+    ],
+    "websiteURL": "https://maccimo.com/dictation",
+    "privacyPolicyURL": "https://maccimo.com/privacy",
+    "termsOfServiceURL": "https://maccimo.com/terms",
+    "defaultPrompt": [
+      "What did I dictate this morning?",
+      "Add these product names to my Dictionary",
+      "How much did I dictate this week?"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "supportURL": "https://maccimo.com/help"
+  }
+}

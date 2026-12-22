@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "maccimo-meetings": {
+      "command": "/Applications/Maccimo Meetings.app/Contents/MacOS/maccimo-meetings",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
