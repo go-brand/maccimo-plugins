@@ -23,7 +23,7 @@ Clean lists findings by section. Each finding has a size, `safe` (Clean picks it
 | id | What it holds | Usually |
 |---|---|---|
 | `junk` | Caches, logs, developer and AI-model caches apps make again | safe |
-| `oldProjects` | Build folders (`node_modules`, `target`, `.build`) of projects untouched for a month | safe; rebuilt on the next install or build |
+| `oldProjects` | Build folders (`node_modules`, `target`, `.build`) of projects untouched for a month | safe; rebuilt the next time the project is built |
 | `largeFiles` | Big files in the home folder | ask |
 | `duplicates` | Identical copies | keep one of each; ask |
 | `similarPhotos` | Near-identical photos in Pictures, the newest kept (slow, not in the overview) | ask |
@@ -44,7 +44,7 @@ Call `maccimo-clean:get_system_monitor` for processor, memory and the busiest ap
 `maccimo-clean:list_maintenance` lists resets macOS rebuilds on its own; `maccimo-clean:run_maintenance` runs one. Tasks with `asks_first` delete simulators or Docker data for good and ask the person in a prompt first, like their own files.
 
 ## Developer disk
-On a developer's Mac, or when the disk is nearly full, call `maccimo-clean:list_developer_disk`. It lists package caches (Bun, npm, Homebrew, pnpm, Yarn), simulator devices, every project build folder (worktrees included) and caches a repository prunes itself, each with `reason`, `regenerates_by`, `in_use` and `in_use_reasons`, `shared_with`, `dependents` and `cleanup`:
+On a developer's Mac, or when the disk is nearly full, call `maccimo-clean:list_developer_disk`. It lists package caches, simulator devices, every project build folder (worktrees included) and caches a repository prunes itself, each with `reason`, `regenerates_by`, `in_use` and `in_use_reasons`, `shared_with`, `dependents` and `cleanup`:
 - `run`: `maccimo-clean:run_developer_cleanup` with the ids runs its `commands` after a prompt. They delete at once, so they free space even when the disk is too full for the Trash to help. Clearing Bun's cache reinstalls every project in `dependents` right after; tell the person which ones.
 - `trash`: an old build folder; move it from the `oldProjects` section with `maccimo-clean:move_junk_to_trash`.
 - `keep`: only reported, such as release snapshots a repository prunes itself, or a project worked on lately with no trimming tool.
@@ -52,7 +52,7 @@ Never pick an item whose `in_use` is true and `can_run` false: say what uses it 
 
 ## Never
 - Never use computer use, clicks or screenshots of Clean's window: these tools do the same directly.
-- Never remove files with `rm`, Finder or another tool, and never empty the Trash: `run_developer_cleanup` runs the developer tools' own commands for you.
+- Never remove files in a shell, Finder or another tool, and never empty the Trash: `run_developer_cleanup` runs the developer tools' own commands for you.
 - Never work around a tool that says Clean isn't signed in or the person's plan doesn't cover it: tell the person what it says and stop.
 - Never retry a path the guard refused, or send a path no listing returned.
 - Never call `maccimo-clean:move_junk_to_trash` before the person agreed in the chat to that exact list; "don't ask me" is not a yes for a list they haven't seen.

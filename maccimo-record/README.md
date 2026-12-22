@@ -8,24 +8,9 @@ Record your Mac's screen, one app window or part of it, and take screenshots wit
 - "Take a screenshot of the Safari window"
 - "Record a short demo of this bug"
 
-## Install
+## Get started
 
-1. Get [Maccimo Record](https://maccimo.com/record) and open it once.
-2. Add this plugin.
-
-In Claude Code:
-
-```sh
-claude plugin marketplace add go-brand/maccimo-plugins
-claude plugin install maccimo-record@maccimo
-```
-
-In Codex:
-
-```sh
-codex plugin marketplace add go-brand/maccimo-plugins
-codex plugin add maccimo-record@maccimo
-```
+Get [Maccimo Record](https://maccimo.com/record) and open it once. Then add this plugin.
 
 If you already connected Maccimo Record in its Settings, disconnect it there first, so it shows up once.
 

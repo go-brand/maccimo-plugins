@@ -8,24 +8,9 @@ Design app and web screens on the Maccimo Design canvas. It works with the Macci
 - "Turn this page into three variations"
 - "Make a prototype of this flow"
 
-## Install
+## Get started
 
-1. Get [Maccimo Design](https://maccimo.com/design) and open it once.
-2. Add this plugin.
-
-In Claude Code:
-
-```sh
-claude plugin marketplace add go-brand/maccimo-plugins
-claude plugin install maccimo-design@maccimo
-```
-
-In Codex:
-
-```sh
-codex plugin marketplace add go-brand/maccimo-plugins
-codex plugin add maccimo-design@maccimo
-```
+Get [Maccimo Design](https://maccimo.com/design) and open it once. Then add this plugin.
 
 If you already connected Maccimo Design in its Settings, disconnect it there first, so it shows up once.
 

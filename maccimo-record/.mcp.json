@@ -1,10 +1,7 @@
 {
   "mcpServers": {
     "maccimo-record": {
-      "command": "sh",
-      "args": [
-        "${CLAUDE_PLUGIN_ROOT}/connect.sh"
-      ]
+      "command": "${CLAUDE_PLUGIN_ROOT}/connect.sh"
     }
   }
 }

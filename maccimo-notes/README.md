@@ -8,24 +8,9 @@ Read, write and organize your notes, tasks and bookmarks in Maccimo Notes. It wo
 - "Add a task to call the bank tomorrow"
 - "Turn this chat into a note"
 
-## Install
+## Get started
 
-1. Get [Maccimo Notes](https://maccimo.com/notes) and open it once.
-2. Add this plugin.
-
-In Claude Code:
-
-```sh
-claude plugin marketplace add go-brand/maccimo-plugins
-claude plugin install maccimo-notes@maccimo
-```
-
-In Codex:
-
-```sh
-codex plugin marketplace add go-brand/maccimo-plugins
-codex plugin add maccimo-notes@maccimo
-```
+Get [Maccimo Notes](https://maccimo.com/notes) and open it once. Then add this plugin.
 
 If you already connected Maccimo Notes in its Settings, disconnect it there first, so it shows up once.
 

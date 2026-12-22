@@ -8,24 +8,9 @@ Ask what was said, decided or agreed in the meetings Maccimo Meetings recorded. 
 - "List my action items from this week's calls"
 - "Who talked about pricing?"
 
-## Install
+## Get started
 
-1. Get [Maccimo Meetings](https://maccimo.com/meetings) and open it once.
-2. Add this plugin.
-
-In Claude Code:
-
-```sh
-claude plugin marketplace add go-brand/maccimo-plugins
-claude plugin install maccimo-meetings@maccimo
-```
-
-In Codex:
-
-```sh
-codex plugin marketplace add go-brand/maccimo-plugins
-codex plugin add maccimo-meetings@maccimo
-```
+Get [Maccimo Meetings](https://maccimo.com/meetings) and open it once. Then add this plugin.
 
 If you already connected Maccimo Meetings in its Settings, disconnect it there first, so it shows up once.
 
