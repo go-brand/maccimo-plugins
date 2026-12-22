@@ -1,6 +1,6 @@
 {
   "name": "maccimo-notes",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Read, write and organize your notes, tasks and bookmarks in Maccimo Notes.",
   "author": {
     "name": "Go Brand LLC",
@@ -14,7 +14,7 @@
     "notes",
     "mac"
   ],
-  "mcpServers": "./.codex-plugin/mcp.json",
+  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Maccimo Notes",
     "shortDescription": "Read, write and organize your notes",
