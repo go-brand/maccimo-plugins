@@ -1,9 +1,9 @@
 {
   "mcpServers": {
     "maccimo-notes": {
-      "command": "/Applications/Maccimo Notes.app/Contents/MacOS/MaccimoNotes",
+      "command": "sh",
       "args": [
-        "mcp"
+        "${CLAUDE_PLUGIN_ROOT}/connect.sh"
       ]
     }
   }

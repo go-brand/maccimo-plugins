@@ -1,6 +1,6 @@
 {
   "name": "maccimo-clean",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "See what fills your Mac and free up space with Maccimo Clean.",
   "author": {
     "name": "Go Brand LLC",
@@ -14,7 +14,7 @@
     "clean",
     "mac"
   ],
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./.codex-plugin/mcp.json",
   "interface": {
     "displayName": "Maccimo Clean",
     "shortDescription": "Free up space on your Mac",

@@ -31,4 +31,4 @@ If you already connected Maccimo Notes in its Settings, disconnect it there firs
 
 ## Privacy
 
-The plugin talks only to Maccimo Notes on your Mac. What it reads goes to the AI app you ask. Read the [privacy policy](https://maccimo.com/privacy) and [terms](https://maccimo.com/terms).
+The plugin starts Maccimo Notes from your Applications folder and talks only to it. What it reads goes to the AI app you ask. Read the [privacy policy](https://maccimo.com/privacy) and [terms](https://maccimo.com/terms).

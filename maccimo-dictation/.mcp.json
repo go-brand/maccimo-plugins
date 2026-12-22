@@ -1,9 +1,9 @@
 {
   "mcpServers": {
     "maccimo-dictation": {
-      "command": "/Applications/Maccimo Dictation.app/Contents/MacOS/maccimo",
+      "command": "sh",
       "args": [
-        "mcp"
+        "${CLAUDE_PLUGIN_ROOT}/connect.sh"
       ]
     }
   }

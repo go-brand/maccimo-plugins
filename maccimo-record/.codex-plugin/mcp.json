@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "maccimo-record": {
+      "command": "/Applications/Maccimo Record.app/Contents/MacOS/MaccimoRecord",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

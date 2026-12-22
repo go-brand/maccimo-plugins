@@ -1,6 +1,6 @@
 {
   "name": "maccimo-dictation",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find what you dictated, see your stats, and edit your Dictionary and Snippets in Maccimo Dictation.",
   "author": {
     "name": "Go Brand LLC",
@@ -14,7 +14,7 @@
     "dictation",
     "mac"
   ],
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./.codex-plugin/mcp.json",
   "interface": {
     "displayName": "Maccimo Dictation",
     "shortDescription": "Find and tidy what you dictated",

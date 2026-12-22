@@ -1,9 +1,9 @@
 {
   "mcpServers": {
     "maccimo-clean": {
-      "command": "/Applications/Maccimo Clean.app/Contents/MacOS/MaccimoClean",
+      "command": "sh",
       "args": [
-        "mcp"
+        "${CLAUDE_PLUGIN_ROOT}/connect.sh"
       ]
     }
   }

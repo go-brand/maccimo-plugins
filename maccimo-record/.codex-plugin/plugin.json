@@ -1,6 +1,6 @@
 {
   "name": "maccimo-record",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Record your Mac's screen, one app window or part of it, and take screenshots with Maccimo Record.",
   "author": {
     "name": "Go Brand LLC",
@@ -14,7 +14,7 @@
     "record",
     "mac"
   ],
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./.codex-plugin/mcp.json",
   "interface": {
     "displayName": "Maccimo Record",
     "shortDescription": "Record your screen from a chat",

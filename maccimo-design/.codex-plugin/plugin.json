@@ -1,6 +1,6 @@
 {
   "name": "maccimo-design",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Design app and web screens on the Maccimo Design canvas.",
   "author": {
     "name": "Go Brand LLC",
@@ -14,7 +14,7 @@
     "design",
     "mac"
   ],
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./.codex-plugin/mcp.json",
   "interface": {
     "displayName": "Maccimo Design",
     "shortDescription": "Design screens on your Mac",

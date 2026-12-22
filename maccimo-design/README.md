@@ -31,4 +31,4 @@ If you already connected Maccimo Design in its Settings, disconnect it there fir
 
 ## Privacy
 
-The plugin talks only to Maccimo Design on your Mac. What it reads goes to the AI app you ask. Read the [privacy policy](https://maccimo.com/privacy) and [terms](https://maccimo.com/terms).
+The plugin starts Maccimo Design from your Applications folder and talks only to it. What it reads goes to the AI app you ask. Read the [privacy policy](https://maccimo.com/privacy) and [terms](https://maccimo.com/terms).

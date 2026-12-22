@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "maccimo-dictation": {
+      "command": "/Applications/Maccimo Dictation.app/Contents/MacOS/maccimo",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

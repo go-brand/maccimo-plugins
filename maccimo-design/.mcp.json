@@ -1,9 +1,9 @@
 {
   "mcpServers": {
     "maccimo-design": {
-      "command": "/Applications/Maccimo Design.app/Contents/MacOS/maccimo-design",
+      "command": "sh",
       "args": [
-        "mcp"
+        "${CLAUDE_PLUGIN_ROOT}/connect.sh"
       ]
     }
   }

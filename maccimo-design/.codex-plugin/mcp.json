@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "maccimo-design": {
+      "command": "/Applications/Maccimo Design.app/Contents/MacOS/maccimo-design",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
