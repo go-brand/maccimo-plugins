@@ -8,6 +8,14 @@ Design app and web screens on the Maccimo Design canvas. It works with the Macci
 - "Turn this page into three variations"
 - "Make a prototype of this flow"
 
+## What it can change
+
+- Create and change designs, pages, components and prototypes
+- Delete layers and saved branches, and archive designs
+- Put an earlier version of a design back
+- Save PDFs in your Downloads
+- Send a problem report to the Maccimo team
+
 ## Get started
 
 Get [Maccimo Design](https://maccimo.com/design) and open it once. Then add this plugin.

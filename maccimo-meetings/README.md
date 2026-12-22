@@ -8,6 +8,10 @@ Ask what was said, decided or agreed in the meetings Maccimo Meetings recorded. 
 - "List my action items from this week's calls"
 - "Who talked about pricing?"
 
+## What it can change
+
+- Nothing: it only reads your meetings and transcripts
+
 ## Get started
 
 Get [Maccimo Meetings](https://maccimo.com/meetings) and open it once. Then add this plugin.

@@ -8,6 +8,13 @@ Find what you dictated, see your stats, and edit your Dictionary and Snippets in
 - "Add these product names to my Dictionary"
 - "How much did I dictate this week?"
 
+## What it can change
+
+- Add, change and delete Dictionary entries and Snippets
+- Delete dictations, with their kept recordings
+- Transcribe a dictation again, or put an earlier version back
+- Change dictation settings
+
 ## Get started
 
 Get [Maccimo Dictation](https://maccimo.com/dictation) and open it once. Then add this plugin.

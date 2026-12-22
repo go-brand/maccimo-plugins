@@ -8,6 +8,12 @@ See what fills your Mac and free up space with Maccimo Clean. It works with the 
 - "Free up space, but ask me first"
 - "Find big files I no longer need"
 
+## What it can change
+
+- Move junk and files you agreed to remove to the Trash
+- Delete developer caches, simulators or Docker data for good, after asking you
+- Run maintenance tasks
+
 ## Get started
 
 Get [Maccimo Clean](https://maccimo.com/clean) and open it once. Then add this plugin.

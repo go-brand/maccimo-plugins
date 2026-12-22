@@ -8,6 +8,11 @@ Record your Mac's screen, one app window or part of it, and take screenshots wit
 - "Take a screenshot of the Safari window"
 - "Record a short demo of this bug"
 
+## What it can change
+
+- Start and stop a recording of the screen, a window or an area
+- Save recordings and screenshots on your Mac
+
 ## Get started
 
 Get [Maccimo Record](https://maccimo.com/record) and open it once. Then add this plugin.

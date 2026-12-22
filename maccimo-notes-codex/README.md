@@ -8,6 +8,13 @@ Read, write and organize your notes, tasks and bookmarks in Maccimo Notes. It wo
 - "Add a task to call the bank tomorrow"
 - "Turn this chat into a note"
 
+## What it can change
+
+- Write, change and move notes, tasks, folders and bookmarks
+- Move notes and folders to the Trash
+- Put an earlier version of a note back
+- Add comments and resolve them
+
 ## Get started
 
 Get [Maccimo Notes](https://maccimo.com/notes) and open it once. Then add this plugin.
