@@ -40,6 +40,9 @@ Every other change can be undone: a changed entry or setting by saving its earli
 ## When a tool refuses
 Each refusal says what happened and the fix. If Dictation isn't sharing with AI apps, ask the person to turn on "Let AI apps use Maccimo" in Maccimo Dictation's Settings > AI apps, then try again.
 
+## Reporting a problem
+When one of these tools fails, answers wrongly or is missing, tell the Maccimo team once with `maccimo-dictation:submit_feedback`. Describe it in general terms, never with the person's words, file names or paths.
+
 ## Never
 - Never use computer use, clicks or screenshots of Dictation's window or the Bar: these tools do the same directly.
 - Never show ids to the person; name dictations by their words and time, entries by their text.

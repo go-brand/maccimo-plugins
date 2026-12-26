@@ -50,6 +50,9 @@ On a developer's Mac, or when the disk is nearly full, call `maccimo-clean:list_
 - `keep`: only reported, such as release snapshots a repository prunes itself, or a project worked on lately with no trimming tool.
 Never pick an item whose `in_use` is true and `can_run` false: say what uses it (a build, a running simulator) and wait. A worktree's uncommitted or unpushed work never goes away with it. Sizes of items with `shared_with` count APFS clones in full; report the `freed` the tool measured, not the sum of sizes.
 
+## Reporting a problem
+When one of these tools fails, answers wrongly or is missing, tell the Maccimo team once with `maccimo-clean:submit_feedback`. Describe it in general terms, never with the person's words, file names or paths.
+
 ## Never
 - Never use computer use, clicks or screenshots of Clean's window: these tools do the same directly.
 - Never remove files in a shell, Finder or another tool, and never empty the Trash: `run_developer_cleanup` runs the developer tools' own commands for you.
